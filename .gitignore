@@ -1,0 +1,10 @@
+node_modules/
+.env
+dist/
+build/
+.DS_Store
+*.log
+tournament-backend/node_modules/
+tournament-frontend/node_modules/
+tournament-backend/.env
+tournament-frontend/.env
